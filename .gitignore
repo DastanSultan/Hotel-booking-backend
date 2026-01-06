@@ -1,37 +1,33 @@
-# ===== Java =====
-*.class
-
-# ===== Maven / Gradle =====
+HELP.md
 target/
-build/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
 
-# ===== Logs =====
-*.log
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
 
-# ===== IntelliJ IDEA =====
-.idea/
-*.iml
+### IntelliJ IDEA ###
+.idea
 *.iws
+*.iml
 *.ipr
-out/
 
-# ===== OS =====
-.DS_Store
-Thumbs.db
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
 
-# ===== Package files (НЕ коммитим) =====
-*.jar
-*.war
-*.ear
-*.zip
-*.tar.gz
-*.rar
-
-# ===== Environment / Secrets =====
-.env
-application.properties
-application.yml
-
-# ===== JVM crash logs =====
-hs_err_pid*
-replay_pid*
+### VS Code ###
+.vscode/
